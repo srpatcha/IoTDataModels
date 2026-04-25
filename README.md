@@ -1,5 +1,5 @@
-# Open Connectivity Foundatation | IoT Data Models
-© 2016-2022 Open Connectivity Foundatation. All rights reserved.
+# Open Connectivity Foundation | IoT Data Models
+© 2016-2022 Open Connectivity Foundation. All rights reserved.
 
 Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:
 
